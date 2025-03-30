@@ -1,0 +1,555 @@
+{
+  "template": "shipany-template-one",
+  "theme": "light",
+  "header": {
+    "brand": {
+      "title": "Image to Image AI",
+      "logo": {
+        "src": "/logo.svg",
+        "alt": "Image to Image AI"
+      },
+      "url": "/"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "Features",
+          "url": "/#feature",
+          "icon": "HiOutlineSparkles"
+        },
+        {
+          "title": "Pricing",
+          "url": "/#pricing",
+          "icon": "MdPayment"
+        },
+        {
+          "title": "Showcase",
+          "url": "/#introduce",
+          "icon": "BiCube"
+        },
+        {
+          "title": "Blog",
+          "url": "/posts",
+          "icon": ""
+        }
+      ]
+    },
+    "buttons": [
+      {
+        "title": "Try Now",
+        "url": "/#image-to-image",
+        "variant": "link",
+        "icon": "RiArrowRightUpLine"
+      }
+    ],
+    "show_sign": true,
+    "show_theme": true,
+    "show_locale": true
+  },
+  "hero": {
+    "title": "Image to Image AI",
+    "highlight_text": "Image to Image",
+    "description": "Our Image to Image AI transforms your photos with stunning realism and diverse artistic styles. Create exactly what you envision with the most versatile AI image generator.",
+    "announcement": {
+      "label": "new version",
+      "title": "🎉 Flux 1.1",
+      "url": "/#image-to-image"
+    },
+    "buttons": [],
+    "show_happy_users": true,
+    "show_badge": false
+  },
+  "introduce": {
+    "name": "introduce",
+    "title": "What is Image to Image AI",
+    "label": "Introduce",
+    "description": "Our Image to Image AI generator is a powerful tool that transforms your existing images into new, unique creations. Discuss Image to Image AI on Reddit and discover endless possibilities.",
+    "image": {
+      "src": "/imgs/features/image-to-image.jpg"
+    },
+    "items": [
+      {
+        "title": "Effortless Transformation",
+        "description": "Easily transform images with our intuitive interface. Perfect for generating creative content.",
+        "icon": "RiMagicFill"
+      },
+      {
+        "title": "Advanced AI Technology",
+        "description": "Utilize state-of-the-art AI to modify and enhance your images with precision.",
+        "icon": "RiBrainFill"
+      },
+      {
+        "title": "High-Quality Results",
+        "description": "Generate high-resolution images suitable for any project or platform.",
+        "icon": "RiAwardFill"
+      }
+    ]
+  },
+  "benefit": {
+    "name": "benefit",
+    "title": "Why Choose Image to Image AI",
+    "label": "Benefits",
+    "description": "Discover the advantages of using our Image to Image AI generator, from creative flexibility to time-saving features.",
+    "items": [
+      {
+        "title": "Creative Freedom",
+        "description": "Unleash your creativity with endless image transformation possibilities. Ideal for artists and designers.",
+        "icon": "RiNextjsFill",
+        "image": {
+          "src": "/imgs/features/2.png"
+        }
+      },
+      {
+        "title": "User-Friendly Interface",
+        "description": "Our platform is designed for ease of use, making it accessible to everyone, regardless of technical skill.",
+        "icon": "RiClapperboardAiLine",
+        "image": {
+          "src": "/imgs/features/3.png"
+        }
+      },
+      {
+        "title": "Time-Saving Efficiency",
+        "description": "Quickly generate the images you need, saving valuable time in your creative process.",
+        "icon": "RiCodeFill",
+        "image": {
+          "src": "/imgs/features/4.png"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "name": "usage",
+    "title": "How to Use Image to Image AI",
+    "description": "Create stunning images with our AI in four simple steps:",
+    "image_position": "left",
+    "text_align": "center",
+    "items": [
+      {
+        "title": "Upload Your Image",
+        "description": "Start by uploading the image you want to transform. Our AI supports various formats."
+      },
+      {
+        "title": "Choose Your Settings",
+        "description": "Select from a range of settings to customize the transformation process. Experiment with different styles and effects."
+      },
+      {
+        "title": "Generate Your Image",
+        "description": "Use an effective image-to-image prompt to guide the AI in creating your new image."
+      },
+      {
+        "title": "Download and Share",
+        "description": "Download your newly generated image in high resolution. Share your creation with the world!"
+      }
+    ]
+  },
+  "feature": {
+    "name": "feature",
+    "title": "Key Features of Image to Image AI",
+    "description": "Explore the powerful features that make our AI image generator the best choice for your creative needs.",
+    "items": [
+      {
+        "title": "Advanced Customization",
+        "description": "Tailor every aspect of your image transformation with our detailed customization options.",
+        "icon": "RiSettings4Fill"
+      },
+      {
+        "title": "Diverse Style Options",
+        "description": "Choose from a wide range of styles to create unique and captivating images.",
+        "icon": "RiPaletteFill"
+      },
+      {
+        "title": "High-Resolution Output",
+        "description": "Generate images in stunning high resolution, perfect for any use case.",
+        "icon": "RiHdFill"
+      },
+      {
+        "title": "Fast Processing",
+        "description": "Experience rapid image generation, allowing you to bring your ideas to life quickly.",
+        "icon": "RiFlashlightFill"
+      },
+      {
+        "title": "User-Friendly Interface",
+        "description": "Our intuitive interface makes it easy for anyone to create amazing images.",
+        "icon": "RiLayoutFill"
+      },
+      {
+        "title": "Community and Support",
+        "description": "Join our community to share tips, get inspired, and receive support from our team.",
+        "icon": "RiTeamFill"
+      }
+    ]
+  },
+  "showcase": {
+    "name": "showcase",
+    "title": "Creations with Image to Image AI",
+    "description": "Be inspired by the stunning images created with our AI. Join our community and share your creations!",
+    "items": [
+      {
+        "title": "Abstract Art",
+        "description": "Transform ordinary images into extraordinary abstract art pieces.",
+        "url": "https://example.com/abstract",
+        "target": "_blank",
+        "image": {
+          "src": "/imgs/showcases/7.png"
+        }
+      },
+      {
+        "title": "Realistic Portraits",
+        "description": "Create lifelike portraits from any image with stunning detail.",
+        "url": "https://example.com/portraits",
+        "target": "_blank",
+        "image": {
+          "src": "/imgs/showcases/5.png"
+        }
+      },
+      {
+        "title": "Fantasy Landscapes",
+        "description": "Generate breathtaking fantasy landscapes from your photos.",
+        "url": "https://example.com/fantasy",
+        "target": "_blank",
+        "image": {
+          "src": "/imgs/showcases/1.png"
+        }
+      },
+      {
+        "title": "Modern Art",
+        "description": "Turn your images into modern art masterpieces with our AI.",
+        "url": "https://example.com/modern",
+        "target": "_blank",
+        "image": {
+          "src": "/imgs/showcases/2.png"
+        }
+      },
+      {
+        "title": "Surreal Imagery",
+        "description": "Explore the surreal by transforming your images into dreamlike creations.",
+        "url": "https://example.com/surreal",
+        "target": "_blank",
+        "image": {
+          "src": "/imgs/showcases/3.png"
+        }
+      },
+      {
+        "title": "Nature Scenes",
+        "description": "Enhance and transform nature photos into stunning visual experiences.",
+        "url": "https://example.com/nature",
+        "target": "_blank",
+        "image": {
+          "src": "/imgs/showcases/4.png"
+        }
+      },
+      {
+        "title": "Urban Art",
+        "description": "Convert urban scenes into vibrant and dynamic art pieces.",
+        "url": "https://example.com/urban",
+        "target": "_blank",
+        "image": {
+          "src": "/imgs/showcases/6.png"
+        }
+      },
+      {
+        "title": "Sci-Fi Visions",
+        "description": "Create futuristic sci-fi images from your everyday photos.",
+        "url": "https://example.com/scifi",
+        "target": "_blank",
+        "image": {
+          "src": "/imgs/showcases/8.png"
+        }
+      },
+      {
+        "title": "Historical Reimagined",
+        "description": "Reimagine historical scenes with a modern twist using our AI.",
+        "url": "https://example.com/historical",
+        "target": "_blank",
+        "image": {
+          "src": "/imgs/showcases/9.png"
+        }
+      }
+    ]
+  },
+  "stats": {
+    "name": "stats",
+    "label": "Stats",
+    "title": "People Love Image to Image AI",
+    "description": "for its ease of use and stunning results.",
+    "icon": "FaRegHeart",
+    "items": [
+      {
+        "title": "Trusted by",
+        "label": "30k+",
+        "description": "Customers"
+      },
+      {
+        "title": "Built in",
+        "label": "20+",
+        "description": "Styles"
+      },
+      {
+        "title": "Generate Fast in",
+        "label": "5",
+        "description": "Seconds"
+      }
+    ]
+  },
+  "pricing": {
+    "name": "pricing",
+    "label": "Pricing",
+    "title": "Pricing",
+    "description": "Experience the full power of Image to Image AI. Choose the plan that's right for you.",
+    "groups": [],
+    "items": [
+      {
+        "title": "Free",
+        "description": "Get started with Image to Image AI for free.",
+        "features_title": "Includes",
+        "features": [
+          "10 credits",
+          "Standard resolution output",
+          "Default style",
+          "Email support"
+        ],
+        "interval": "month",
+        "amount": 0,
+        "currency": "USD",
+        "price": "$0",
+        "original_price": "",
+        "unit": "USD",
+        "is_featured": false,
+        "tip": "Perfect for trying out Image to Image AI!",
+        "button": {
+          "title": "Try for Free",
+          "url": "/#image-to-image",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "free",
+        "product_name": "Image to Image AI Free",
+        "credits": 0,
+        "valid_months": 0
+      },
+      {
+        "title": "Pro",
+        "description": "$0.5 / image",
+        "label": "Popular",
+        "features_title": "Everything in Free, plus",
+        "features": [
+          "20 credits",
+          "One time purchase",
+          "Advanced image transformations",
+          "Access to all premium styles",
+          "Unlimited generations",
+          "High-resolution output",
+          "Priority support"
+        ],
+        "interval": "month",
+        "amount": 999,
+        "currency": "USD",
+        "price": "$9.99",
+        "original_price": "$19.99",
+        "unit": "USD",
+        "is_featured": true,
+        "tip": "Best value for regular users!",
+        "button": {
+          "title": "Get Pro",
+          "url": "/#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "pro",
+        "product_name": "Image to Image AI Pro",
+        "credits": 20,
+        "valid_months": 1
+      },
+      {
+        "title": "Max",
+        "description": "$0.29 / image",
+        "features_title": "Everything in Pro, plus",
+        "features": [
+          "100 credits",
+          "One time purchase",
+          "24/7 support"
+        ],
+        "interval": "one-time",
+        "amount": 2900,
+        "currency": "USD",
+        "price": "$29",
+        "original_price": "$59",
+        "unit": "USD",
+        "is_featured": false,
+        "tip": "Best value for large projects!",
+        "button": {
+          "title": "Get Premium",
+          "url": "/#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "premium",
+        "product_name": "Image to Image AI Enterprise",
+        "credits": 100,
+        "valid_months": 1
+      }
+    ]
+  },
+  "testimonial": {
+    "name": "testimonial",
+    "label": "Testimonial",
+    "title": "What Users Say About Image to Image AI",
+    "description": "Hear from artists, designers, and creators who have transformed their work with Image to Image AI.",
+    "icon": "GoThumbsup",
+    "items": [
+      {
+        "title": "Emily R.",
+        "label": "Digital Artist",
+        "description": "Image to Image AI has revolutionized the way I create art. The ability to transform images with such ease and precision is incredible!",
+        "image": {
+          "src": "/imgs/users/1.png"
+        }
+      },
+      {
+        "title": "John S.",
+        "label": "Graphic Designer",
+        "description": "The customization options and quality of results from Image to Image AI are unmatched. It's become an essential tool in my design workflow.",
+        "image": {
+          "src": "/imgs/users/2.png"
+        }
+      },
+      {
+        "title": "Sarah L.",
+        "label": "Photographer",
+        "description": "As a photographer, I'm always looking for new ways to enhance my images. Image to Image AI offers a unique and creative approach to photo editing.",
+        "image": {
+          "src": "/imgs/users/3.png"
+        }
+      },
+      {
+        "title": "Alex M.",
+        "label": "Content Creator",
+        "description": "Image to Image AI helps me create stunning visuals for my content quickly and efficiently. It's a game-changer for content creators!",
+        "image": {
+          "src": "/imgs/users/4.png"
+        }
+      },
+      {
+        "title": "Casey B.",
+        "label": "Indie Game Developer",
+        "description": "Using Image to Image AI, I've been able to create unique graphics for my games that stand out. It's an invaluable tool for indie developers.",
+        "image": {
+          "src": "/imgs/users/5.png"
+        }
+      },
+      {
+        "title": "Jordan K.",
+        "label": "Marketing Professional",
+        "description": "Image to Image AI has transformed our marketing campaigns. The ability to quickly generate high-quality, engaging images has been a huge asset.",
+        "image": {
+          "src": "/imgs/users/6.png"
+        }
+      }
+    ]
+  },
+  "faq": {
+    "name": "faq",
+    "label": "FAQ",
+    "title": "Frequently Asked Questions About Image to Image AI",
+    "description": "Have another question? Contact us on Discord or by email.",
+    "items": [
+      {
+        "title": "What is Image to Image AI and how does it work?",
+        "description": "Image to Image AI is an advanced tool that uses artificial intelligence to transform existing images into new creations. You upload an image, choose your settings, and the AI modifies the image based on your selections."
+      },
+      {
+        "title": "Is Image to Image AI free to use?",
+        "description": "Yes, we offer a free version of Image to Image AI that includes basic features and limited usage. For more advanced features and higher usage limits, we offer paid plans like Pro and Enterprise."
+      },
+      {
+        "title": "What types of images can I generate with Image to Image AI?",
+        "description": "You can generate a wide variety of images, including abstract art, realistic portraits, fantasy landscapes, and more. The possibilities are endless with our diverse style options and customization settings."
+      },
+      {
+        "title": "How long does it take to generate an image?",
+        "description": "Image generation time varies depending on the complexity of the transformation and the chosen settings. However, our AI is optimized for fast processing, and most images are generated within minutes."
+      },
+      {
+        "title": "Can I use the generated images for commercial purposes?",
+        "description": "Yes, images generated with our paid plans (Pro and Enterprise) can be used for commercial purposes. Please refer to our Terms of Service for more details."
+      },
+      {
+        "title": "How can I get support or provide feedback?",
+        "description": "We offer community support through our Discord channel, where you can also provide feedback and share your creations. For paid users, we offer priority support via email."
+      }
+    ]
+  },
+  "cta": {
+    "name": "cta",
+    "title": "Transform Your Images with Image to Image AI",
+    "description": "Join thousands of creators and start your image transformation journey today.",
+    "buttons": [
+      {
+        "title": "Try Image to Image AI Free",
+        "url": "/signup",
+        "target": "_blank",
+        "icon": "GoArrowUpRight"
+      }
+    ]
+  },
+  "footer": {
+    "name": "footer",
+    "brand": {
+      "title": "Image to Image AI",
+      "description": "Transform your images with the power of AI. Create stunning visuals effortlessly with our advanced Image to Image AI generator.",
+      "logo": {
+        "src": "/logo.svg",
+        "alt": "Image to Image AI"
+      },
+      "url": "/"
+    },
+    "copyright": "© 2025 • Image to Image AI All rights reserved.",
+    "nav": {
+      "items": [
+        {
+          "title": "About",
+          "children": [
+            {
+              "title": "Features",
+              "url": "/#feature",
+              "target": "_self"
+            },
+            {
+              "title": "Showcases",
+              "url": "/#introduce",
+              "target": "_self"
+            },
+            {
+              "title": "Pricing",
+              "url": "/#pricing",
+              "target": "_self"
+            }
+          ]
+        },
+        {
+          "title": "Resources",
+          "children": [
+          ]
+        },
+        {
+          "title": "Friends",
+          "children": [
+          ]
+        }
+      ]
+    },
+    "social": {
+      "items": [
+      ]
+    },
+    "agreement": {
+      "items": [
+        {
+          "title": "Privacy Policy",
+          "url": "/privacy-policy"
+        },
+        {
+          "title": "Terms of Service",
+          "url": "/terms-of-service"
+        }
+      ]
+    }
+  }
+}

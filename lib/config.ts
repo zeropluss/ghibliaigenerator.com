@@ -1,0 +1,1 @@
+export const WEB_BASE_URI = process.env.NEXT_PUBLIC_WEB_BASE_URI || ''; 

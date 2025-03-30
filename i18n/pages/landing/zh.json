@@ -1,0 +1,613 @@
+{
+  "template": "shipany-template-one",
+  "theme": "light",
+  "header": {
+    "brand": {
+      "title": "图生图AI",
+      "logo": {
+        "src": "/logo.svg",
+        "alt": "图生图AI"
+      },
+      "url": "/zh"
+    },
+    "nav": {
+      "items": [
+        {
+          "title": "功能特点",
+          "url": "/#feature",
+          "icon": "HiOutlineSparkles"
+        },
+        {
+          "title": "定价",
+          "url": "/zh#pricing",
+          "icon": "MdPayment"
+        },
+        {
+          "title": "案例展示",
+          "url": "/zh#introduce",
+          "icon": "BiCube"
+        }
+      ]
+    },
+    "buttons": [
+      {
+        "title": "开始使用",
+        "url": "/signup",
+        "target": "_blank",
+        "variant": "link",
+        "icon": "RiArrowRightUpLine"
+      }
+    ],
+    "show_sign": true,
+    "show_theme": true,
+    "show_locale": true
+  },
+  "hero": {
+    "title": "免费使用图生图AI",
+    "highlight_text": "图生图",
+    "description": "使用我们先进的AI轻松转换您的图像。<br/>最佳的图片生成图片工具，带来令人惊叹的效果。<br/>立即免费试用我们的图生图AI！",
+    "announcement": {
+      "label": "免费",
+      "title": "🎉 免费试用图生图AI",
+      "url": "/zh#image-to-image"
+    },
+    "tip": "🎁 限时优惠：立即免费开始！",
+    "buttons": [
+      {
+        "title": "立即试用",
+        "icon": "RiFlashlightFill",
+        "url": "/zh#image-to-image",
+        "target": "_self",
+        "variant": "default"
+      }
+    ],
+    "show_happy_users": true,
+    "show_badge": false
+  },
+  "branding": {
+    "title": "图生图AI 建立在巨人的肩膀上",
+    "items": [
+      {
+        "title": "Next.js",
+        "image": {
+          "src": "/imgs/logos/nextjs.svg",
+          "alt": "Next.js"
+        }
+      },
+      {
+        "title": "React",
+        "image": {
+          "src": "/imgs/logos/react.svg",
+          "alt": "React"
+        }
+      },
+      {
+        "title": "TailwindCSS",
+        "image": {
+          "src": "/imgs/logos/tailwindcss.svg",
+          "alt": "TailwindCSS"
+        }
+      },
+      {
+        "title": "Shadcn/UI",
+        "image": {
+          "src": "/imgs/logos/shadcn.svg",
+          "alt": "Shadcn/UI"
+        }
+      },
+      {
+        "title": "Vercel",
+        "image": {
+          "src": "/imgs/logos/vercel.svg",
+          "alt": "Vercel"
+        }
+      }
+    ]
+  },
+  "introduce": {
+    "name": "introduce",
+    "title": "什么是图生图AI",
+    "label": "介绍",
+    "description": "我们的图生图AI生成器是一个强大的工具，可将现有图像转换为新的独特创作。探索图生图AI的无限可能。",
+    "image": {
+      "src": "/imgs/features/image-to-image.jpg"
+    },
+    "items": [
+      {
+        "title": "轻松转换",
+        "description": "通过我们直观的界面轻松转换图像。完美适合生成创意内容。",
+        "icon": "RiNextjsFill"
+      },
+      {
+        "title": "先进AI技术",
+        "description": "利用最先进的AI技术精确修改和增强您的图像。",
+        "icon": "RiDatabase2Line"
+      },
+      {
+        "title": "高质量结果",
+        "description": "生成适用于任何项目或平台的高分辨率图像。",
+        "icon": "RiCloudyFill"
+      }
+    ]
+  },
+  "benefit": {
+    "name": "benefit",
+    "title": "为什么选择图生图AI",
+    "label": "优势",
+    "description": "发现使用我们图生图AI生成器的优势，从创意灵活性到省时功能。",
+    "items": [
+      {
+        "title": "创意自由",
+        "description": "释放您的创造力，探索无限的图像转换可能性。非常适合艺术家和设计师。",
+        "icon": "RiNextjsFill",
+        "image": {
+          "src": "/imgs/features/2.png"
+        }
+      },
+      {
+        "title": "用户友好界面",
+        "description": "我们的平台设计简单易用，无论技术水平如何，每个人都能轻松上手。",
+        "icon": "RiClapperboardAiLine",
+        "image": {
+          "src": "/imgs/features/3.png"
+        }
+      },
+      {
+        "title": "节省时间",
+        "description": "快速生成您需要的图像，为您的创作过程节省宝贵时间。",
+        "icon": "RiCodeFill",
+        "image": {
+          "src": "/imgs/features/4.png"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "name": "usage",
+    "title": "如何使用图生图AI",
+    "description": "通过四个简单步骤用我们的AI创建惊艳图像：",
+    "image": {
+      "src": "/imgs/features/image-to-image.jpg"
+    },
+    "image_position": "left",
+    "text_align": "center",
+    "items": [
+      {
+        "title": "上传图片",
+        "description": "首先上传您想要转换的图片。我们的AI支持多种格式。",
+        "image": {
+          "src": "/imgs/features/5.png"
+        }
+      },
+      {
+        "title": "选择设置",
+        "description": "从多种设置中选择以自定义转换过程。尝试不同的风格和效果。",
+        "image": {
+          "src": "/imgs/features/6.png"
+        }
+      },
+      {
+        "title": "生成图像",
+        "description": "使用有效的图生图提示词来引导AI创建您的新图像。",
+        "image": {
+          "src": "/imgs/features/7.png"
+        }
+      },
+      {
+        "title": "下载分享",
+        "description": "以高分辨率下载您新生成的图像。与世界分享您的创作！",
+        "image": {
+          "src": "/imgs/features/8.png"
+        }
+      }
+    ]
+  },
+  "feature": {
+    "name": "feature",
+    "title": "图生图AI核心功能",
+    "description": "探索使我们的AI图像生成器成为创意需求最佳选择的功能。",
+    "items": [
+      {
+        "title": "高级定制",
+        "description": "通过我们详细的定制选项调整图像转换的每个方面。",
+        "icon": "RiNextjsFill"
+      },
+      {
+        "title": "多样化风格",
+        "description": "从丰富的风格中选择，创建独特而引人注目的图像。",
+        "icon": "RiKey2Fill"
+      },
+      {
+        "title": "高分辨率输出",
+        "description": "生成令人惊叹的高分辨率图像，适合任何用途。",
+        "icon": "RiDatabase2Line"
+      },
+      {
+        "title": "快速处理",
+        "description": "体验快速的图像生成，让您的创意快速成真。",
+        "icon": "RiCloudy2Fill"
+      },
+      {
+        "title": "直观界面",
+        "description": "我们的直观界面让任何人都能轻松创建令人惊叹的图像。",
+        "icon": "RiBarChart2Line"
+      },
+      {
+        "title": "社区与支持",
+        "description": "加入我们的社区分享技巧，获取灵感，并获得我们团队的支持。",
+        "icon": "RiRobot2Line"
+      }
+    ]
+  },
+  "showcase": {
+    "name": "showcase",
+    "title": "使用图生图AI的作品",
+    "description": "从我们AI创作的令人惊叹的图像中获取灵感。加入我们的社区，分享您的作品！",
+    "items": [
+      {
+        "title": "抽象艺术",
+        "description": "将普通图像转换成非凡的抽象艺术作品。",
+        "url": "https://example.com/abstract",
+        "target": "_blank",
+        "image": {
+          "src": "/imgs/showcases/7.png"
+        }
+      },
+      {
+        "title": "写实人像",
+        "description": "从任何图像创建栩栩如生的人像，细节令人惊叹。",
+        "url": "https://example.com/portraits",
+        "target": "_blank",
+        "image": {
+          "src": "/imgs/showcases/5.png"
+        }
+      },
+      {
+        "title": "奇幻景观",
+        "description": "从您的照片生成令人屏息的奇幻景观。",
+        "url": "https://example.com/fantasy",
+        "target": "_blank",
+        "image": {
+          "src": "/imgs/showcases/1.png"
+        }
+      },
+      {
+        "title": "现代艺术",
+        "description": "用我们的AI将您的图像转换成现代艺术杰作。",
+        "url": "https://example.com/modern",
+        "target": "_blank",
+        "image": {
+          "src": "/imgs/showcases/2.png"
+        }
+      },
+      {
+        "title": "超现实图像",
+        "description": "探索超现实主义，将您的图像转换成如梦似幻的创作。",
+        "url": "https://example.com/surreal",
+        "target": "_blank",
+        "image": {
+          "src": "/imgs/showcases/3.png"
+        }
+      },
+      {
+        "title": "自然场景",
+        "description": "增强和转换自然照片，创造令人惊叹的视觉体验。",
+        "url": "https://example.com/nature",
+        "target": "_blank",
+        "image": {
+          "src": "/imgs/showcases/4.png"
+        }
+      },
+      {
+        "title": "城市艺术",
+        "description": "将城市场景转换成充满活力的动态艺术作品。",
+        "url": "https://example.com/urban",
+        "target": "_blank",
+        "image": {
+          "src": "/imgs/showcases/6.png"
+        }
+      },
+      {
+        "title": "科幻愿景",
+        "description": "从您的日常照片创建未来科幻图像。",
+        "url": "https://example.com/scifi",
+        "target": "_blank",
+        "image": {
+          "src": "/imgs/showcases/8.png"
+        }
+      },
+      {
+        "title": "历史重现",
+        "description": "使用我们的AI以现代风格重新演绎历史场景。",
+        "url": "https://example.com/historical",
+        "target": "_blank",
+        "image": {
+          "src": "/imgs/showcases/9.png"
+        }
+      }
+    ]
+  },
+  "stats": {
+    "name": "stats",
+    "label": "统计",
+    "title": "用户喜爱图生图AI",
+    "description": "因为它易于使用且快速发布。",
+    "icon": "FaRegHeart",
+    "items": [
+      {
+        "title": "信任",
+        "label": "3W+",
+        "description": "客户"
+      },
+      {
+        "title": "内置",
+        "label": "20+",
+        "description": "组件"
+      },
+      {
+        "title": "快速发布",
+        "label": "5",
+        "description": "分钟"
+      }
+    ]
+  },
+  "pricing": {
+    "name": "pricing",
+    "label": "定价",
+    "title": "定价",
+    "description": "体验图生图AI的全部功能。选择适合您的方案。",
+    "groups": [],
+    "items": [
+      {
+        "title": "免费版",
+        "description": "免费开始使用图生图AI。",
+        "features_title": "包含",
+        "features": [
+          "10积分",
+          "默认样式",
+          "低分辨率",
+          "社区支持"
+        ],
+        "interval": "month",
+        "amount": 0,
+        "currency": "USD",
+        "price": "$0",
+        "original_price": "",
+        "unit": "USD",
+        "is_featured": false,
+        "tip": "完美的图生图AI体验入门！",
+        "button": {
+          "title": "免费试用",
+          "url": "/#image-to-image",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "free",
+        "product_name": "图生图AI免费版",
+        "credits": 0,
+        "valid_months": 0
+      },
+      {
+        "title": "专业版",
+        "description": "$0.5 / 图片",
+        "label": "热门",
+        "features_title": "包含免费版所有功能，另加",
+        "features": [
+          "20积分",
+          "一次性购买",
+          "高分辨率",
+          "高级样式",
+          "优先支持"
+        ],
+        "interval": "month",
+        "amount": 999,
+        "currency": "USD",
+        "price": "$9.99",
+        "original_price": "$19.99",
+        "unit": "USD",
+        "is_featured": true,
+        "tip": "常规用户的最佳选择！",
+        "button": {
+          "title": "获取专业版",
+          "url": "/zh#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "pro",
+        "product_name": "图生图AI专业版",
+        "credits": 20,
+        "valid_months": 1
+      },
+      {
+        "title": "至尊版",
+        "description": "$0.29 / 图片",
+        "features_title": "包含专业版所有功能，另加",
+        "features": [
+          "100积分",
+          "一次性购买",
+          "24/7支持"
+        ],
+        "interval": "one-time",
+        "amount": 2900,
+        "currency": "USD",
+        "price": "$29",
+        "original_price": "$59",
+        "unit": "USD",
+        "is_featured": false,
+        "tip": "大型项目的最佳选择！",
+        "button": {
+          "title": "获取至尊版",
+          "url": "/zh#pricing",
+          "icon": "RiFlashlightFill"
+        },
+        "product_id": "premium",
+        "product_name": "图生图AI至尊版",
+        "credits": 100,
+        "valid_months": 1
+      }
+    ]
+  },
+  "testimonial": {
+    "name": "testimonial",
+    "label": "用户评价",
+    "title": "用户如何评价图生图AI",
+    "description": "听听使用我们AI图像生成器的设计师和创作者怎么说。",
+    "icon": "GoThumbsup",
+    "items": [
+      {
+        "title": "李明",
+        "label": "数字艺术家",
+        "description": "图生图AI彻底改变了我的创作方式，只需简单几步就能将普通照片变成艺术品，效率提升惊人！",
+        "image": {
+          "src": "/imgs/users/1.png"
+        }
+      },
+      {
+        "title": "王思雨",
+        "label": "平面设计师",
+        "description": "自定义选项和输出质量超出预期，现在它是我设计工作流中不可或缺的工具！",
+        "image": {
+          "src": "/imgs/users/2.png"
+        }
+      },
+      {
+        "title": "张伟",
+        "label": "摄影师",
+        "description": "作为摄影师，我一直在寻找新的修图方式。这个AI工具提供了独特的创意视角，让我的作品焕发新生！",
+        "image": {
+          "src": "/imgs/users/3.png"
+        }
+      },
+      {
+        "title": "陈芳",
+        "label": "内容创作者",
+        "description": "帮助我快速产出高质量的视觉内容，粉丝互动率提升了300%，真正的创作神器！",
+        "image": {
+          "src": "/imgs/users/4.png"
+        }
+      },
+      {
+        "title": "周杰",
+        "label": "独立游戏开发者",
+        "description": "生成的游戏素材极具特色，让我的独立游戏在Steam上获得了特别好评！",
+        "image": {
+          "src": "/imgs/users/5.png"
+        }
+      },
+      {
+        "title": "林悦",
+        "label": "市场营销总监",
+        "description": "快速生成吸引眼球的活动素材，我们的广告点击率提升了2倍，客户反馈超赞！",
+        "image": {
+          "src": "/imgs/users/6.png"
+        }
+      }
+    ]
+  },
+  "faq": {
+    "name": "faq",
+    "label": "常见问题",
+    "title": "关于图生图AI的常见问题",
+    "description": "还有其他问题？通过 Discord 或邮件联系我们。",
+    "items": [
+      {
+        "title": "图生图AI是什么？如何工作？",
+        "description": "图生图AI是一款先进的AI图像转换工具，通过深度学习算法分析输入图像并生成全新视觉作品。上传图片后，AI会根据您的设置参数进行智能转换。"
+      },
+      {
+        "title": "使用需要专业技术吗？",
+        "description": "完全不需要！我们设计了直观的操作界面，三步即可完成图像转换。无需任何AI或设计背景，小白用户也能轻松上手。"
+      },
+      {
+        "title": "支持哪些图像类型？",
+        "description": "支持JPG/PNG/WEBP等主流格式，最高可处理8K分辨率图像。特别适合艺术创作、商业设计、社交媒体配图等场景。"
+      },
+      {
+        "title": "生成需要多久？",
+        "description": "常规图像处理仅需10-30秒，4K高清图像约1-2分钟。采用分布式GPU集群加速，确保快速响应。"
+      },
+      {
+        "title": "商业用途是否合规？",
+        "description": "专业版和企业版用户享有完整商用授权，生成图像可用于广告、产品设计等商业场景，版权归属使用者所有。"
+      },
+      {
+        "title": "如何保证隐私安全？",
+        "description": "采用银行级加密传输，处理完成后自动删除源文件。付费用户可开启私有云部署，数据完全自主掌控。"
+      }
+    ]
+  },
+  "cta": {
+    "name": "cta",
+    "title": "用图生图AI转换您的图像",
+    "description": "加入数千名创作者，今天就开始您的图像转换之旅。",
+    "buttons": [
+      {
+        "title": "免费试用图生图AI",
+        "url": "/signup",
+        "target": "_blank",
+        "icon": "GoArrowUpRight"
+      }
+    ]
+  },
+  "footer": {
+    "name": "footer",
+    "brand": {
+      "title": "图生图AI",
+      "description": "用AI的力量转换您的图像。通过我们先进的图生图AI生成器轻松创建惊艳视觉效果。",
+      "logo": {
+        "src": "/logo.svg",
+        "alt": "图生图AI"
+      },
+      "url": "/zh"
+    },
+    "copyright": "© 2025 • 图生图AI 保留所有权利。",
+    "nav": {
+      "items": [
+        {
+          "title": "关于",
+          "children": [
+            {
+              "title": "功能特点",
+              "url": "/#feature",
+              "target": "_self"
+            },
+            {
+              "title": "案例展示",
+              "url": "/zh#introduce",
+              "target": "_self"
+            },
+            {
+              "title": "定价",
+              "url": "/zh#pricing",
+              "target": "_self"
+            }
+          ]
+        },
+        {
+          "title": "资源",
+          "children": [
+          ]
+        },
+        {
+          "title": "友情链接",
+          "children": [
+          ]
+        }
+      ]
+    },
+    "social": {
+      "items": [
+      ]
+    },
+    "agreement": {
+      "items": [
+        {
+          "title": "隐私政策",
+          "url": "/privacy-policy"
+        },
+        {
+          "title": "服务条款",
+          "url": "/terms-of-service"
+        }
+      ]
+    }
+  }
+}
